@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Rajnish Shiv</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="project.css" />
+</head>
+<body>
+  <div class="mainbox">
+
+    <!-- 🐦 1️⃣ Flappy Bird -->
+    <section class="project normal">
+      <div class="lefta">
+        <div class="card">
+          <div class="background"></div>
+          <img class="project-img" src="assets/bird.png" alt="Flappy Bird" />
+          <div class="project-text">Flappy Bird</div>
+          <div class="box box1"><span class="icon"><img src="assets/html5-logo.png" /></span></div>
+          <div class="box box2"><span class="icon"><img src="assets/css3-logo.png" /></span></div>
+          <div class="box box3"><span class="icon"><img src="assets/js-logo.png" /></span></div>
+        </div>
+      </div>
+      <div class="rightb"><h2>Flappy Bird Game</h2><p>HTML • CSS • JS clone of the classic game.</p></div>
+    </section>
+
+    <!-- 📋 2️⃣ Task Manager API -->
+    <section class="project reverse">
+      <div class="lefta">
+        <div class="card">
+          <div class="background"></div>
+          <img class="project-img" src="assets/taskapi.png" alt="Task Manager API" />
+          <div class="project-text">Task Manager API</div>
+          <div class="box box1"><span class="icon"><img src="assets/springboot-logo.png" /></span></div>
+          <div class="box box2"><span class="icon"><img src="assets/mysql-logo.png" /></span></div>
+        </div>
+      </div>
+      <div class="rightb"><h2>Task Manager API</h2><p>Spring Boot REST API with MySQL database.</p></div>
+    </section>
+
+    <!-- 🧠 3️⃣ Quiz App -->
+    <section class="project normal">
+      <div class="lefta">
+        <div class="card">
+          <div class="background"></div>
+          <img class="project-img" src="assets/quizapp.png" alt="Quiz App" />
+          <div class="project-text">Quiz App</div>
+          <div class="box box1"><span class="icon"><img src="assets/java-logo.png" /></span></div>
+        </div>
+      </div>
+      <div class="rightb"><h2>Quiz App</h2><p>Java console-based quiz application.</p></div>
+    </section>
+
+    <!-- 👟 4️⃣ Nike Store Website -->
+    <section class="project reverse">
+      <div class="lefta">
+        <div class="card">
+          <div class="background"></div>
+          <img class="project-img" src="assets/nike.png" alt="Nike Store" />
+          <div class="project-text">Nike Store</div>
+          <div class="box box1"><span class="icon"><img src="assets/html5-logo.png" /></span></div>
+          <div class="box box2"><span class="icon"><img src="assets/css3-logo.png" /></span></div>
+          <div class="box box3"><span class="icon"><img src="assets/js-logo.png" /></span></div>
+        </div>
+      </div>
+      <div class="rightb"><h2>Nike Store Website</h2><p>Responsive frontend store built with HTML, CSS, JS.</p></div>
+    </section>
+
+    <!-- ⚔️ 5️⃣ Word Warrior -->
+    <section class="project normal">
+      <div class="lefta">
+        <div class="card">
+          <div class="background"></div>
+          <img class="project-img" src="assets/wordwarrior.png" alt="Word Warrior" />
+          <div class="project-text">Word Warrior</div>
+          <div class="box box1"><span class="icon"><img src="assets/html5-logo.png" /></span></div>
+          <div class="box box2"><span class="icon"><img src="assets/css3-logo.png" /></span></div>
+          <div class="box box3"><span class="icon"><img src="assets/js-logo.png" /></span></div>
+          <div class="box box4"><span class="icon"><img src="assets/java-logo.png" /></span></div>
+        </div>
+      </div>
+      <div class="rightb"><h2>Word Warrior</h2><p>Interactive word puzzle built with JS & Java backend.</p></div>
+    </section>
+
+  </div>
+
+  <script>
+    // fade-in on scroll
+    const sections = document.querySelectorAll(".project");
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add("show"); });
+    }, { threshold: 0.2 });
+    sections.forEach(s => obs.observe(s));
+  </script>
+</body>
+</html>

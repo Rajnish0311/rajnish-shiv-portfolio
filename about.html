@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me - Rajnish Shiv</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div>
+      <img class="char" src="assets/charr.png" alt="Rajnish Shiv Character">
+      <h1>Rajnish Shiv</h1>
+      <p>Java Developer • Problem Solver • Tech Explorer</p>
+      <p class="bio">
+        I'm a passionate Java developer who loves turning ideas into clean, efficient code. 
+        With a strong focus on problem-solving and continuous learning, I enjoy building 
+        impactful projects and exploring modern technologies.
+      </p>
+    </div>
+  </div>
+
+  <section class="portfolio-grid">
+    <div class="tile tile1">Profile</div>
+    <div class="tile tile2">Projects</div>
+    <div class="tile tile3">Skills</div>
+    <div class="tile tile4">About</div>
+    <div class="tile tile5">Achievements</div>
+    <div class="tile tile6">Experience</div>
+    <div class="tile tile7">Certificates</div>
+    <div class="tile tile8">Resume</div>
+    <div class="tile tile9">Contact</div>
+  </section>
+
+  <script>
+    // ✨ Scroll Animation for Tiles
+    const tiles = document.querySelectorAll('.tile');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    tiles.forEach(tile => observer.observe(tile));
+  </script>
+
+</body>
+</html>

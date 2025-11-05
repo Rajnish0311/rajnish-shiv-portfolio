@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills Flipbook</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Signature&family=Momo+Trust+Display&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="skills.css">
+</head>
+
+<body>
+ <div class="flipbook" id="flipbook">
+  <div class="hard text-xover">
+    <h1>Skills</h1>
+    
+    <h3>Of Rajnish</h3>
+  </div>
+  <div class="hard"></div>
+  <div class="page">
+<img src="assets/java.png" alt="">
+<h1>Java</h1>
+  </div>
+  <div class="page">
+<video src="assets/html.mp4" autoplay muted loop></video> 
+<h1>HTML</h1> </div>
+  <div class="page">
+    <video src="assets/css.mp4" autoplay muted loop></video>
+    <h1>CSS</h1>
+  </div>
+  <div class="page"> 
+    <img src="assets/js-file.png" alt="">
+    <h1>JavaScript</h1>
+  </div>
+  <div class="page">
+    <img src="assets/sql-server.png" alt="">
+    <h1> MY SQL</h1>
+  </div>
+  <div class="page">
+    <img src="assets/icons8-spring-boot-48.png" alt="">
+    <h1>Spring Boot</h1>
+  </div>
+  <div class="hard">The End</div>
+  <div class="hard">Thank You!!</div>
+</div>
+<p>Use Arrow Keys to Navigate</p>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Turn.js (working version CDN) -->
+<script src="https://cdn.jsdelivr.net/gh/blasten/turn.js/turn.min.js"></script>
+
+<script>
+  $('#flipbook').turn({
+    width: 1000,
+    height: 600,
+    autoCenter: true,
+    gradients: true,
+    elevation: 50
+  });
+</script>
+
+</body>
+<script src="skill.js"></script>
+</html>
